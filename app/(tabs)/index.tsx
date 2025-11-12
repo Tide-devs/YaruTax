@@ -1,5 +1,5 @@
 import { connectSocket } from "@/services/socket"
-import { getAuthToken, getToken } from "@/services/token"
+import { deleteToken, getAuthToken, getToken } from "@/services/token"
 import { router } from "expo-router"
 import { jwtDecode } from "jwt-decode"
 import { useEffect } from "react"
@@ -19,12 +19,14 @@ export default function HomeScreen() {
         if (decode && decode.type === 'login') {
           if (decode.role === 'user') {
             router.push('/user')
+            await deleteToken()
           }
           if (decode.role === 'admin') {
             router.push('/admin')
           }
           if (decode.role === 'driver') {
-
+            await deleteToken()
+            router.push('/driver')
           }
         } else if (decode && decode.type === 'register') {
           router.push('/auth/register/confirm')

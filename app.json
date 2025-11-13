@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.yarutax"
     },
     "web": {
       "output": "static",
@@ -45,8 +46,8 @@
       "reactCompiler": true
     },
     "extra": {
-      "BACKEND_API_URL": "http://10.62.60.109:3000/api/",
-      "BACKEND_SOCKET_URL" : "http://10.62.60.109:3000",
+      "BACKEND_API_URL": "http://192.168.100.12:3000/api/",
+      "BACKEND_SOCKET_URL": "http://192.168.100.12:3000",
       "API_KEY_MAPS_API": "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6ImUzODBmODVkMDJiZDQzMmViYTExMTg3NzUwODMxMGYxIiwiaCI6Im11cm11cjY0In0="
     }
   }
